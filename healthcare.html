@@ -1,0 +1,188 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <title>Healthcare Analytics | Nafisat Aremu</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+
+<body class="is-preload">
+
+<div id="wrapper">
+<div id="main">
+<div class="inner">
+
+    <!-- Header -->
+    <header id="header">
+        <a href="index.html" class="logo">
+            <strong>Nafisat Omolola Aremu</strong> | Portfolio
+        </a>
+    </header>
+
+    <!-- Project Introduction -->
+    <section>
+        <header class="main">
+            <h1>Optimizing Healthcare Resource Allocation Across Nigerian States</h1>
+            <p>Power BI | Data Analytics | Healthcare Infrastructure</p>
+        </header>
+
+        <span class="image main">
+            <img src="images/healthcare-dashboard-1.png" alt="Population density and bed deficiency page" />
+        </span>
+
+        <h2>Project Overview</h2>
+        <p>
+            This project analyses healthcare resource distribution across
+            Nigerian states using demographic, infrastructure and disease
+            incidence data. The goal is to identify disparities, examine
+            disease patterns and support better planning and resource allocation.
+        </p>
+    </section>
+
+    <!-- Business Problem -->
+    <section>
+        <header class="major"><h2>Business Problem</h2></header>
+        <p>
+            Healthcare infrastructure is unevenly distributed, and population
+            needs differ between states. Decision-makers need reliable data to
+            see where resources are, identify gaps and prioritise interventions.
+        </p>
+    </section>
+
+    <!-- Objectives -->
+    <section>
+        <header class="major"><h2>Project Objectives</h2></header>
+        <ul>
+            <li>Analyse healthcare infrastructure across Nigerian states.</li>
+            <li>Evaluate operational beds relative to population.</li>
+            <li>Examine healthcare facility types and ownership.</li>
+            <li>Investigate disease incidence across states.</li>
+            <li>Explore geopolitical zone differences in healthcare resources.</li>
+            <li>Present findings through interactive Power BI dashboards.</li>
+        </ul>
+    </section>
+
+    <!-- Tools -->
+    <section>
+        <header class="major"><h2>Tools and Technologies</h2></header>
+        <div class="features">
+            <article>
+                <span class="icon solid fa-chart-bar"></span>
+                <div class="content">
+                    <h3>Power BI</h3>
+                    <p>Dashboard development and data visualisation.</p>
+                </div>
+            </article>
+            <article>
+                <span class="icon solid fa-database"></span>
+                <div class="content">
+                    <h3>Power Query</h3>
+                    <p>Data cleaning and transformation.</p>
+                </div>
+            </article>
+            <article>
+                <span class="icon solid fa-calculator"></span>
+                <div class="content">
+                    <h3>DAX</h3>
+                    <p>Measures, calculations and analytical metrics.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Dataset -->
+    <section>
+        <header class="major"><h2>Dataset Description</h2></header>
+        <p>The analysis used three main datasets:</p>
+
+        <h3>1. Demographics Dataset</h3>
+        <p>Population, state names, population growth rate and GDP per capita.</p>
+
+        <h3>2. Healthcare Infrastructure Dataset</h3>
+        <p>Facility ID, facility type, ownership, operational beds and power supply reliability.</p>
+
+        <h3>3. Disease Incidence Dataset</h3>
+        <p>Disease categories, reported cases and mortality rates per 100,000 by state.</p>
+    </section>
+
+    <!-- Data Preparation -->
+    <section>
+        <header class="major"><h2>Data Cleaning and Modelling</h2></header>
+        <p>
+            The data was cleaned and transformed, including standardising state
+            names and handling missing values. The tables were then modelled
+            around a state dimension table with geopolitical zones.
+        </p>
+    </section>
+
+    <!-- Method -->
+    <section>
+        <header class="major"><h2>Measures and Risk Score</h2></header>
+        <ul>
+            <li>Bed deficiency is measured against a target of 5 beds per 10,000 people.</li>
+            <li>The composite risk score weights mortality at 40%, population density at 30% and lack of public facilities at 30%.</li>
+        </ul>
+    </section>
+
+    <!-- Dashboard -->
+    <section>
+        <header class="major"><h2>Dashboard and Visualisation</h2></header>
+
+        <h3>Page 1: Population Density and Beds</h3>
+        <p>A state shape map with summary cards, a bar chart and a state filter.</p>
+        <span class="image main">
+            <img src="images/healthcare-dashboard-1.png" alt="Dashboard page 1" />
+        </span>
+
+        <h3>Page 2: Disease Hotspots</h3>
+        <p>A bubble map of cases and mortality, with a disease filter, scatter plot and state table.</p>
+        <span class="image main">
+            <img src="images/healthcare-dashboard-2.png" alt="Dashboard page 2" />
+        </span>
+
+        <h3>Page 3: Zone Drill-down</h3>
+        <p>A zone filter with a state table, risk score chart and summary cards.</p>
+        <span class="image main">
+            <img src="images/healthcare-dashboard-3.png" alt="Dashboard page 3" />
+        </span>
+    </section>
+
+    <!-- Findings -->
+    <section>
+        <header class="major"><h2>Key Findings</h2></header>
+        <ul>
+            <li>About 138,853 additional beds are needed nationally to meet the target.</li>
+            <li>Lagos, Borno, Kano, Rivers and Osun need the most beds.</li>
+            <li>Benue, Lagos, Ebonyi, Borno and Ondo have the highest risk scores.</li>
+            <li>Lagos and Borno appear in both lists, making them strong priorities.</li>
+        </ul>
+    </section>
+
+    <!-- Recommendations -->
+    <section>
+        <header class="major"><h2>Recommendations</h2></header>
+        <ul>
+            <li>Prioritise Lagos and Borno for new bed capacity.</li>
+            <li>Review disease response and public facility coverage in the highest-risk states.</li>
+            <li>Plan bed investment using both the size of the shortfall and the risk score.</li>
+            <li>Update the analysis as new population and disease data become available.</li>
+        </ul>
+    </section>
+
+    <ul class="actions">
+        <li><a href="index.html" class="button primary">Back to Portfolio</a></li>
+    </ul>
+
+</div>
+</div>
+</div>
+
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
